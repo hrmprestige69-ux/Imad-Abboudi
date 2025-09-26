@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HRMPRESTIGE - Réservation Taxi</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background-color: #f9f9f9;
+    }
+    header {
+      background: #000;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+      letter-spacing: 2px;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .banner {
+      background: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70') no-repeat center center/cover;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    .banner h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+      background: rgba(0,0,0,0.5);
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 5px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      margin: 10px;
+      font-size: 16px;
+      color: #fff;
+      background: #007bff;
+      border: none;
+      border-radius: 5px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #0056b3;
+    }
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    form input, form textarea {
+      width: 90%;
+      max-width: 400px;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+    }
+    form button {
+      padding: 12px 25px;
+      border: none;
+      border-radius: 5px;
+      background: #28a745;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    form button:hover {
+      background: #1e7e34;
+    }
+    footer {
+      background: #000;
+      color: #fff;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>HRMPRESTIGE</h1>
+    <nav>
+      <a href="#reservation">Réservation</a>
+      <a href="#apropos">À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="banner">
+    <h2>Votre Taxi Premium 24/7</h2><br>
+    <a href="tel:+33683535180" class="btn">📞 Appeler maintenant</a>
+    <a href="https://wa.me/33683535180?text=Bonjour%2C+je+veux+réserver+un+taxi" class="btn">💬 Réserver via WhatsApp</a>
+  </div>
+
+  <section id="reservation">
+    <h2>Réservation en ligne</h2>
+    <form action="mailto:contact@hrmprestige.com" method="post" enctype="text/plain">
+      <input type="text" name="Nom" placeholder="Votre nom" required><br>
+      <input type="tel" name="Téléphone" placeholder="Votre téléphone" required><br>
+      <input type="text" name="Départ" placeholder="Lieu de départ" required><br>
+      <input type="text" name="Destination" placeholder="Destination" required><br>
+      <input type="datetime-local" name="DateHeure" required><br>
+      <textarea name="Message" rows="4" placeholder="Remarques..."></textarea><br>
+      <button type="submit">Envoyer la réservation</button>
+    </form>
+  </section>
+
+  <section id="apropos">
+    <h2>À propos de HRMPRESTIGE</h2>
+    <p>HRMPRESTIGE vous propose un service de taxi premium, disponible 24h/24 et 7j/7.  
+       Confort, ponctualité et sécurité sont nos priorités.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>📞 Téléphone : <a href="tel:+33683535180">06 83 53 51 80</a></p>
+    <p>💬 WhatsApp : <a href="https://wa.me/33683535180">Cliquez ici</a></p>
+    <p>📧 Email : contact@hrmprestige.com</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 HRMPRESTIGE - Tous droits réservés</p>
+  </footer>
+
+</body>
+</html>
